@@ -23,7 +23,7 @@ SELECT
         )
     ) AS `articles!: Articles`,
     JSON_OBJECT(
-        'value', SUM(registration_invoices.count * articles.price),
+        'value', SUM(CAST(registration_invoices.count AS SIGNED) * articles.price),
         'decimals', club_information.bank_currency_decimals,
         'currency', club_information.bank_currency
     ) AS `total: Json<Price>`,
