@@ -27,7 +27,7 @@ SELECT
         'decimals', club_information.bank_currency_decimals,
         'currency', club_information.bank_currency
     ) AS `total: Json<Price>`,
-    CAST(DATE "2026-12-31" AS DATE) AS `target!: _`,
+    CAST(DATE "2027-01-14" AS DATE) AS `target!: _`,
     JSON_OBJECT(
         'name', club_information.name_full,
         'iban', club_information.bank_iban,
